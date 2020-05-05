@@ -164,3 +164,112 @@ Neste cadastro informa-se a ordem de atividades em uma tarefa, os recursos Human
 Cadastro que determina os detalhes de cada serviço, quais as tarefas associadas ao mesmo e suas configurações.
 
 Neste cadastro é determinado se o serviço é de entrada, saída ou interno. Se é Manual ou Automático, Se libera o pedido de venda, qual tarefa deve-se executar e qual função deve ser chamada no coletor para executar a tarefa.
+
+
+**Exemplos de cadastro de serviços:**
+
+<table>
+    <thead>
+        <tr>
+            <th>Serviço</th>
+            <th>Tarefa</th>
+            <th>Atividade</th>
+        </tr>
+    </thead>
+    <tbody>
+    <!-- Serviço 1 -->
+        <tr>
+            <td rowspan=4>Recebimento de produto sem validade</td>
+            <td>Descarga</td>
+            <td>Efetuar descarga</td>
+        </tr>
+        <tr>
+            <td rowspan=3>Conferência</td>
+            <td>Conferência Cega</td>
+        </tr>
+        <tr>
+            <td>Avaliar Divergências</td>
+        </tr>
+        <tr>
+            <td>Repassar divergências (atividade condicional)</td>
+        </tr>
+        <!-- Serviço 2 -->
+        <tr>
+            <td rowspan=6>
+                Expedição Volume único unitizado (pallet completo)
+            </td>
+            <td rowspan=2>
+                Apanhe
+            </td>
+            <td>
+                Movimento Vertical (baixar pallet)
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Movimento horizontal (levar pallet até área de checkout)
+            </td>
+        </tr>
+        <tr>
+            <td rowspan=3>
+                Checkout
+            </td>
+            <td>
+                Desmontar pallet (se necessário)
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Etiquetar volumes
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Movimento Horizontal (levar pallet até a doca ou Stage de consolidação com outros produtos do mesmo pedido)
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Consolidação
+            </td>
+            <td>
+                Conferência de volumes
+            </td>
+        </tr>
+        <!-- Serviço 03 -->
+        <tr>
+            <td rowspan=5>
+                Expedição com apanhe no picking e montagem de volumes.
+            </td>
+            <td rowspan=2>
+                Apanhe
+            </td>
+            <td>
+                Apanhar produtos no endereço de picking apontando unitizador
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Movimento Horizontal (Entregar produtos no endereço de checkout)
+            </td>
+        </tr>
+        <tr>
+            <td rowspan=3>
+                Checkout (Montagem de volumes)
+            </td>
+            <td>
+                Indicar unitizador (volume agrupador/etiqueta de volume)
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Embalar produtos
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Movimento Horizontal (levar pallet até a doca ou Stage de consolidação com outros produtos do mesmo pedido)
+            </td>
+        </tr>
+    </tbody>
+</table>
