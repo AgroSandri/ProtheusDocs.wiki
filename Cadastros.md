@@ -26,7 +26,53 @@ Parâmetros que precisam ser analisados:
 
 # Unitizadores, Normas e Estruturas Físicas
 
-Texto e links
+[![Video explicando os conceitos](https://img.youtube.com/vi/y-7Sou2azXo/1.jpg)](https://www.youtube.com/watch?v=y-7Sou2azXo)
+
+## WMSA010 - Unitizadores ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=370622311))
+Cadastro de Unitizadores de Armazenagem
+
+Unitizadores são estruturas que comportam o produto, considerando sua largura,
+comprimento, altura, capacidade de carga e quantidade máxima para empilhamento.
+
+## WMSA020 - Normas ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=306850092))
+
+Normas indicam como os produtos devem ser acondicionados nos unitizadores
+
+**Exemplo de Utilização para a seguinte norma definida:**
+
+* Norma = caixas de sabão em pó
+* Unitizador = X, tipo palete, medida 2 x 2 metros
+* Lastro = 6
+* Camadas = 3
+
+    Ou seja, para armazenar caixas de sabão em pó deve-se utilizar o unitizador "X" e dispor as caixas de sabão em pó da seguinte maneira:
+	* 6 caixas por andar e 3 andares de altura.
+
+    Este unitizador comporta então; (6 vezes 3) 18 caixas de sabão em pó, de acordo com a norma estabelecida.
+
+## WMSA050 - Estrutura Física ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=370620681))
+
+Cadastro dos tipos de estrutura física existentes para acomodar os unitizadores ou produtos
+São compostas por agrupamentos de endereços com tamanhos iguais.
+
+**Observações**:
+* Cros Docking - Estrutura para transferência direta do recebimento para a expedição
+* Blocado - Área demarcada para acomodar vários pallets
+* Box/Doca - Docas de Recebimento/Expedição
+* Blocado Fracionado - Caixas abertas dentro da estrutura de blocado
+
+
+## WMSA040 - ZONAS DE ARMAZENAGEM ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=370614935))
+
+São os setores do depósito, que entendemos hoje como Layouts
+
+
+## WMSA250 - PRODUTO X ZONA ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=306850159))
+
+A Zona de Armazenagem é associada no complemento do produto. porém, se for necessário que um produto possa ocupar mais de uma zona, deve-se informar neste cadastro.
+
+Sendo assim, os Layouts/Zonas cadastrados não precisam ser limitantes, não sendo necessário cadastrar Layouts "Virtuais" para produtos especiais.
+
 
 # Produtos, Complementos e Sequência de Abastecimento
 
