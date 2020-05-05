@@ -126,5 +126,41 @@ O cadastro das funções será associado nas atividades, sendo assim, quando hou
 
 # Atividades, Tarefas e Serviços
 
-Texto e links
+**Atividade:** É a menor divisão do trabalho identificada
 
+**Tarefa:** Conjunto de atividades com o mesmo objetivo
+
+**Serviço:** É o agrupador que irá determinar uma associação entre diferentes tarefas.
+Por intermédio do serviço, as operações relacionadas ao movimento de um produto são gerenciadas.
+
+Nem toda atividade precisa ser manualmente executada.
+
+Algumas podem ser gerenciadas automaticamente, desde que represente uma ação (real ou gerencial) dentro do sistema.
+
+Também nem toda atividade manual deve ser detalhadamente executada. É importante quebrar as atividades em unidades que possam ser mensuradas e apontadas, de forma que o benefício gerencial obtido seja maior do que o esforço para apontamento.
+
+**Por exemplo:**
+
+1 - No caso de falta de mercadorias no recebimento, o saldo faltante deve ser transferido para um endereço "FALTA", a baixa do estoque destas mercadorias deve ser feita com uma (nota de devolução?), ou cancelamento da nota de origem e lançamento de uma nota corrigida.
+Esta movimentação não ocorre fisicamente no depósito, somente no sistema, então é uma movimentação gerencial, que pode ser automatizada.
+
+2 - A movimentação de apanhe de produtos pode ser dividida em Movimento Vertical e Horizontal. Fisicamente, o movimento vertical pode ser dividido em algo do tipo:
+
+    "Ligar empilhadeira", "Deslocar-se até o endereço", "Subir o Garfo da Empilhadeira", "Encaixar no Pallet", "Retirar o Pallet do Box", "Baixar Garfo", Retirar o Garfo do Pallet".
+
+Esta sequência de passos pode mudar bastante, de acordo com o tipo de pallet e a condição inicial do operador, do recurso, ou do unitizador armazenado.
+
+Porém, pode não ser interessante anotar cada um destes passos, e é custoso demais apontá-los um a um. Sendo assim, gerencialmente podemos apontar apenas o "Movimento Vertical", confiando ao recurso humano a correta adequação da sequência de passos.
+
+
+## Tarefas Vs Atividades (WMSA080 - [TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=306849294))
+
+Cadastro que determina quais atividades compôem uma tarefa.
+
+Neste cadastro informa-se a ordem de atividades em uma tarefa, os recursos Humanos e Físicos utilizados em cada atividade, e se a mesma deve ser apontada pelo coletor (rádio frequência).
+
+## Serviços Vs Tarefas (WMSA070 - [TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=370612880))
+
+Cadastro que determina os detalhes de cada serviço, quais as tarefas associadas ao mesmo e suas configurações.
+
+Neste cadastro é determinado se o serviço é de entrada, saída ou interno. Se é Manual ou Automático, Se libera o pedido de venda, qual tarefa deve-se executar e qual função deve ser chamada no coletor para executar a tarefa.
