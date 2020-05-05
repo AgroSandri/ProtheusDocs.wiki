@@ -20,9 +20,9 @@ Fonte: [TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=362454656#flu
 
 Parâmetros que precisam ser analisados:
 
-[Parametros 01](./Parametros_01.png)
-[Parametros 02](./Parametros_02.png)
-[Parametros 03](./Parametros_03.png)
+![Parametros 01](./Parametros_01.png)
+![Parametros 02](./Parametros_02.png)
+![Parametros 03](./Parametros_03.png)
 
 # Unitizadores, Normas e Estruturas Físicas
 
