@@ -76,7 +76,28 @@ Sendo assim, os Layouts/Zonas cadastrados não precisam ser limitantes, não sen
 
 # Produtos, Complementos e Sequência de Abastecimento
 
-Texto e links
+## MATA010 - Cadastro de Produtos
+
+Configurações relacionadas ao WMS no cadastro de produtos, Dados complementares e indicadores.
+
+* Controlado pelo WMS
+* Rastro (controla lote e/ou validade)
+* Armazém padrão
+* Zona de Armazenagem
+* Tem pulmão
+* Serviço padrão para Entrada
+* Serviço padrão para movimento interno
+* Serviço padrão para saída
+
+
+## Sequência de Abastecimento (WMSA030 - [TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=306848703))
+
+Define a ordem de abastecimento das estruturas na entrada, podendo ser informado percentual de reabastecimento e % mínimo para apanhe.
+Nas operações de apanhe/retirada de produtos, é seguida a mesma ordem, de forma inversa.
+
+**Exemplo de sequência:** Doca > Pulmão > Picking
+
+Neste cadastro teremos que testar várias configurações, e definir quais as mais adequadas para cada tipo de produto.
 
 # Usuários e Funções
 
