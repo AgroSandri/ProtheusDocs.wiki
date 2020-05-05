@@ -101,7 +101,28 @@ Neste cadastro teremos que testar várias configurações, e definir quais as ma
 
 # Usuários e Funções
 
-Texto e links
+## Funções ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=439682638)):
+
+Para o WMS, são utilizadas apenas as descrições das funções. Já estão cadastradas pelo RH, precisamos somente alinhar quais serão associadas a cada usuário.
+
+## Recursos humanos ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=370613588)):
+
+Cada operador deve ter seu próprio usuário cadastrado no sistema, e o mesmo operador pode ser associado a várias funções.
+
+**Observação:**
+
+A ordem das funções indica a prioridade para chamada nas tarefas.
+
+**Exemplo:** Se dois funcionários são Separadores e Conferentes de entrada, porém um deles é primeiro conferente, enquanto o outro é primeiro separador. Quando houver uma tarefa de Conferência, se os dois estiverem ociosos, será chamado o que tem a função de conferente primeiro
+
+## Recursos físicos ([TDN](https://tdn.totvs.com/pages/releaseview.action?pageId=369626785)):
+
+Tratam-se das empilhadeiras, Transpaleiteiras e outros recursos que se queira associar às tarefas do WMS
+
+As informações desse cadastro serão utilizadas na apuração dos custos, para identificar os desvios visando um planejamento para uma solução.
+
+**Observação importante:**
+O cadastro das funções será associado nas atividades, sendo assim, quando houver uma atividade ligada a um conferente, somente os recursos destas funções serão acionados.
 
 # Atividades, Tarefas e Serviços
 
